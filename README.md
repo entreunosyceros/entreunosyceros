@@ -102,7 +102,7 @@ Durante estos años he terminado utilizando tecnologías muy distintas para adap
 <!-- LATEST-REPOS-START -->
 | Proyecto | Descripción |
 | :--- | :--- |
-| [**progress_activity**](https://github.com/entreunosyceros/progress_activity) | Sin descripción. |
+| [**auto-py-to-exe**](https://github.com/entreunosyceros/auto-py-to-exe) | Sin descripción. |
 | [**entreunosyceros**](https://github.com/entreunosyceros/entreunosyceros) | Perfil de usuario |
 | [**tesigno**](https://github.com/entreunosyceros/tesigno) | Aplicación Android para pasar una expresión común a LSE |
 | [**miptvga**](https://github.com/entreunosyceros/miptvga) | Pequeña aplicación Android para reproducir listas IPTV |
