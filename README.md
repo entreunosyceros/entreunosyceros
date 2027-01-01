@@ -102,7 +102,7 @@ Durante estos años he terminado utilizando tecnologías muy distintas para adap
 <!-- LATEST-REPOS-START -->
 | Proyecto | Descripción |
 | :--- | :--- |
-| [**kasicine**](https://github.com/entreunosyceros/kasicine) | APK para reproducir de pelis y series desde servicios Debrid |
+| [**kasicine**](https://github.com/entreunosyceros/kasicine) | APK para reproducir de pelis y series desde servicios Debrid que me hacía falta pamiscosas |
 | [**entreunosyceros**](https://github.com/entreunosyceros/entreunosyceros) | Perfil de usuario |
 | [**tesigno**](https://github.com/entreunosyceros/tesigno) | Aplicación Android para pasar una expresión común a LSE |
 | [**miptvga**](https://github.com/entreunosyceros/miptvga) | Pequeña aplicación Android para reproducir listas IPTV |
