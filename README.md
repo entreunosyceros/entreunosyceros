@@ -102,11 +102,11 @@ Durante estos años he terminado utilizando tecnologías muy distintas para adap
 <!-- LATEST-REPOS-START -->
 | Proyecto | Descripción |
 | :--- | :--- |
+| [**kasitv**](https://github.com/entreunosyceros/kasitv) | Reproductor de listas IPTV con Guía EPG |
 | [**kasicine**](https://github.com/entreunosyceros/kasicine) | APK para reproducir de pelis y series desde servicios Debrid que me hacía falta pamiscosas |
 | [**entreunosyceros**](https://github.com/entreunosyceros/entreunosyceros) | Perfil de usuario |
 | [**tesigno**](https://github.com/entreunosyceros/tesigno) | Aplicación Android para pasar una expresión común a LSE |
 | [**miptvga**](https://github.com/entreunosyceros/miptvga) | Pequeña aplicación Android para reproducir listas IPTV |
-| [**manten1d0**](https://github.com/entreunosyceros/manten1d0) | Nueva versión del programa de mentenimiento básico para Ubuntu. Creado con Python 3.10.12 |
 <!-- LATEST-REPOS-END -->
 
 ---
